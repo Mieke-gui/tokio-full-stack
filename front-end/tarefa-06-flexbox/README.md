@@ -35,6 +35,7 @@ A entrega na plataforma é só `index.html` + `style.css` (ou um `.zip` com os d
 - Com `flex-wrap: wrap`, quando os cartões já não cabem, passam para a linha seguinte.
 - `gap` evita margens soltas e espaço a mais nas pontas.
 - `box-sizing: border-box` faz padding e border contarem dentro da largura.
+- Rodapé sempre em baixo: `body` em `flex-direction: column` com `min-height: 100vh` e `main` com `flex: 1` a ocupar o espaço que sobra.
 - As imagens vêm do Wikimedia Commons, por isso a página precisa de internet para as mostrar.
 
 ## Tecnologias
