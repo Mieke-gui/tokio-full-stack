@@ -20,7 +20,6 @@ tarefa-06-flexbox/
 └── README.md
 ```
 
-A entrega na plataforma é só `index.html` + `style.css` (ou um `.zip` com os dois).
 
 ## Como ver
 
