@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  background-color: #fdf6ec;
+  color: #222222;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2vh 4vw;
+  background-color: #8c3b12;
+  color: white;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+header a {
+  color: white;
+  font-weight: bold;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 3vh 4vw;
+}
+
+.titulo-menu {
+  text-align: center;
+  color: #8c3b12;
+  font-size: 1.6rem;
+}
+
+.menu-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.item {
+  width: 16rem;
+  padding: 1rem;
+  background-color: white;
+  border: 1px solid #e5d5c3;
+  border-radius: 0.6rem;
+  text-align: center;
+}
+
+.item h2 {
+  font-size: 1.25rem;
+  color: #8c3b12;
+}
+
+.item img {
+  width: 100%;
+  height: 22vh;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+footer {
+  padding: 2vh 4vw;
+  background-color: #8c3b12;
+  color: white;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Ecrã pequeno: itens empilhados, quase toda a largura */
+@media (max-width: 600px) {
+  .menu-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .item {
+    width: 95%;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Ecrã médio: itens lado a lado com mais espaço */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .menu-container {
+    gap: 2.5rem;
+  }
+
+  .item {
+    width: 40%;
+  }
+}
+
+/* Modo retrato: header de uma cor */
+@media (orientation: portrait) {
+  header {
+    background-color: #14532d;
+  }
+}
+
+/* Modo paisagem: header de outra cor */
+@media (orientation: landscape) {
+  header {
+    background-color: #8c3b12;
+  }
+}
+
+/* Ecrã de alta densidade: fonte maior */
+@media (min-resolution: 2dppx) {
+  body {
+    font-size: 1.125rem;
+  }
+}

@@ -1,6 +1,6 @@
 # Aula 7 — Design responsivo
 
-Resumo de estudo ligado à [Tarefa 7 — Loja de produtos](../../tarefa-07-design-responsivo/), escrito com as minhas palavras.
+Resumo de estudo ligado à [Tarefa 7 — Restaurante Responsivo](../../tarefa-07-design-responsivo/), escrito com as minhas palavras.
 
 ## A ideia
 
@@ -53,7 +53,7 @@ Começar pelo telemóvel e acrescentar estilos para ecrãs maiores com `min-widt
 Juntos resolvem quase tudo:
 
 - `flex-wrap: wrap` faz os itens passarem para a linha seguinte quando falta espaço.
-- Dentro da media query, `flex-direction: column` muda uma linha de itens para uma coluna empilhada. Foi o que fiz na Tarefa 7 com os produtos.
+- Dentro da media query, `flex-direction: column` muda uma linha de itens para uma coluna empilhada. Foi o que fiz na Tarefa 7 com os itens do menu.
 
 ## Perguntas de treino
 
