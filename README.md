@@ -7,6 +7,7 @@ Atividades do curso **Programação Full Stack: Aplicações Web** da Tokio Scho
 | Atividade | Tema | Tecnologias |
 |---|---|---|
 | [Tarefa 6 — Flexbox](front-end/tarefa-06-flexbox/) | Stand de carros com cartões em Flexbox | HTML5, CSS3 |
+| [Tarefa 7 — Design Responsivo](front-end/tarefa-07-design-responsivo/) | Loja de produtos responsiva com media queries | HTML5, CSS3 |
 
 ### Resumos de estudo
 
@@ -19,6 +20,7 @@ Notas escritas com as minhas palavras a partir das aulas, para rever antes dos t
 - [Aula 4 — CSS e seletores](front-end/resumos/aula-04-css-e-seletores/)
 - [Aula 5 — Modelo em caixa](front-end/resumos/aula-05-modelo-em-caixa/)
 - [Aula 6 — Flexbox](front-end/resumos/aula-06-flexbox/)
+- [Aula 7 — Design responsivo](front-end/resumos/aula-07-design-responsivo/)
 
 ## Sobre
 
