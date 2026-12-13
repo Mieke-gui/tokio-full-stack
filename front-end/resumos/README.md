@@ -6,6 +6,9 @@ Resumos de estudo escritos com as minhas palavras a partir das aulas do curso Fu
 
 | Aula | Tema | Ligação com a prática |
 |---|---|---|
+| [Aula 1 — Introdução ao HTML](aula-01-introducao-ao-html/) | Estrutura do documento e meta tags | Teste 1.1 |
+| [Aula 2 — Elementos principais do HTML](aula-02-elementos-principais-do-html/) | Títulos, listas, links, imagens, semântica, formulários, tabelas, áudio e vídeo | Teste 1.2 |
+| [Aula 3 — Inline vs Block](aula-03-inline-vs-block/) | Elementos inline e block, div e span, classes e ids | Teste 1.3 |
 | [Aula 4 — CSS e seletores](aula-04-css-e-seletores/) | Formas de aplicar CSS, cascata, especificidade e seletores | Teste 1.4 |
 | [Aula 5 — Modelo em caixa](aula-05-modelo-em-caixa/) | Conteúdo, padding, border, margin e `box-sizing` | Teste 1.5 |
 | [Aula 6 — Flexbox](aula-06-flexbox/) | Layout flexível com `display: flex` | [Tarefa 6 — Stand de Carros](../tarefa-06-flexbox/) |

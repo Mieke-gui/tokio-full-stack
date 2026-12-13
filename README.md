@@ -13,6 +13,9 @@ Atividades do curso **Programação Full Stack: Aplicações Web** da Tokio Scho
 Notas escritas com as minhas palavras a partir das aulas, para rever antes dos testes e do exame. O material original fica no campus da escola.
 
 - [Índice dos resumos](front-end/resumos/)
+- [Aula 1 — Introdução ao HTML](front-end/resumos/aula-01-introducao-ao-html/)
+- [Aula 2 — Elementos principais do HTML](front-end/resumos/aula-02-elementos-principais-do-html/)
+- [Aula 3 — Inline vs Block](front-end/resumos/aula-03-inline-vs-block/)
 - [Aula 4 — CSS e seletores](front-end/resumos/aula-04-css-e-seletores/)
 - [Aula 5 — Modelo em caixa](front-end/resumos/aula-05-modelo-em-caixa/)
 - [Aula 6 — Flexbox](front-end/resumos/aula-06-flexbox/)
