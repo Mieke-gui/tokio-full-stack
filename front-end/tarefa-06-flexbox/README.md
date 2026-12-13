@@ -9,7 +9,7 @@ Página de um stand de carros feita com HTML e CSS externo para praticar **Flexb
 - `main` com `.carros-container` em Flexbox e 3 carros, cada um numa `div` com `h2`, `img` e `p`.
 - `footer` com contacto e direitos de autor.
 - `.carros-container` com `display: flex`, `justify-content`, `align-items`, `flex-wrap` e `gap`.
-- Cartões com `flex: 1 1 280px` (grow, shrink, basis) e imagens com `object-fit: cover`.
+- Cartões com largura fixa de 300px e imagens com `object-fit: cover` para não deformarem.
 
 ## Estrutura
 
@@ -32,7 +32,7 @@ A entrega na plataforma é só `index.html` + `style.css` (ou um `.zip` com os d
 
 - `justify-content` alinha no eixo principal; `align-items`, no eixo cruzado.
 - Sem `flex-wrap: wrap`, os cartões ficam numa linha, encolhem e depois transbordam.
-- `flex: 1 1 280px` significa crescer, encolher e partir de 280px.
+- Com `flex-wrap: wrap`, quando os cartões já não cabem, passam para a linha seguinte.
 - `gap` evita margens soltas e espaço a mais nas pontas.
 - `box-sizing: border-box` faz padding e border contarem dentro da largura.
 - As imagens vêm do Wikimedia Commons, por isso a página precisa de internet para as mostrar.
