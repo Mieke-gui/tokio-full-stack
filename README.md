@@ -8,6 +8,15 @@ Atividades do curso **Programação Full Stack: Aplicações Web** da Tokio Scho
 |---|---|---|
 | [Tarefa 6 — Flexbox](front-end/tarefa-06-flexbox/) | Stand de carros com cartões em Flexbox | HTML5, CSS3 |
 
+### Resumos de estudo
+
+Notas escritas com as minhas palavras a partir das aulas, para rever antes dos testes e do exame. O material original fica no campus da escola.
+
+- [Índice dos resumos](front-end/resumos/)
+- [Aula 4 — CSS e seletores](front-end/resumos/aula-04-css-e-seletores/)
+- [Aula 5 — Modelo em caixa](front-end/resumos/aula-05-modelo-em-caixa/)
+- [Aula 6 — Flexbox](front-end/resumos/aula-06-flexbox/)
+
 ## Sobre
 
 Guilherme Cardoso — Analista de Dados em transição para desenvolvimento Full Stack.
