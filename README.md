@@ -6,7 +6,7 @@ Atividades do curso **Programação Full Stack: Aplicações Web** da Tokio Scho
 
 | Atividade | Tema | Tecnologias |
 |---|---|---|
-| [Tarefa 6 — Flexbox](front-end/tarefa-06-flexbox/) | Layout flexível com menu e cartões responsivos | HTML5, CSS3 |
+| [Tarefa 6 — Flexbox](front-end/tarefa-06-flexbox/) | Stand de carros com cartões em Flexbox | HTML5, CSS3 |
 
 ## Sobre
 

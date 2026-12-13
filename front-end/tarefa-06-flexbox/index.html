@@ -3,57 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tarefa 6 — Flexbox</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Stand de Carros — Flexbox</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="cabecalho">
-    <p class="logo">Guilherme<span>Cardoso</span></p>
-    <nav>
-      <ul class="menu">
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#contactos">Contactos</a></li>
-      </ul>
-    </nav>
+  <header>
+    <h1>Stand de Carros</h1>
+    <a href="#">Sobre Nós</a>
   </header>
 
-  <main class="principal" id="inicio">
-    <h1>Projetos do curso Full Stack</h1>
-    <p class="intro">Quatro cartões organizados com Flexbox. Reduz a largura da janela e vê os cartões a passar para a linha seguinte.</p>
+  <main>
+    <div class="carros-container">
 
-    <section class="cartoes" id="projetos">
-      <article class="cartao">
-        <h2>HTML Semântico</h2>
-        <p>Estrutura da página com header, nav, main, section, article e footer, em vez de divs para tudo.</p>
-        <a class="botao" href="#">Ver projeto</a>
-      </article>
+      <div class="carro">
+        <h2>Volkswagen Golf GTI</h2>
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Golf%20GTI%20(Mk%20VIII)%20Washington%20DC%20Metro%20Area%2C%20USA%20(3).jpg?width=800" alt="Volkswagen Golf GTI">
+        <p>Desportivo compacto, ágil na cidade e divertido em estrada, com um interior prático para o dia a dia.</p>
+      </div>
 
-      <article class="cartao">
-        <h2>CSS e Seletores</h2>
-        <p>Seletores de elemento, classe e id, combinadores e especificidade, com o CSS num ficheiro externo.</p>
-        <a class="botao" href="#">Ver projeto</a>
-      </article>
+      <div class="carro">
+        <h2>Tesla Model 3</h2>
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20(2023)%20Auto%20Zuerich%202023%201X7A1313.jpg?width=800" alt="Tesla Model 3">
+        <p>Berlina elétrica silenciosa e tecnológica, ideal para quem quer conduzir sem emissões e com baixos custos de utilização.</p>
+      </div>
 
-      <article class="cartao">
-        <h2>Modelo em Caixa</h2>
-        <p>Conteúdo, padding, border e margin. Com box-sizing: border-box a largura passa a ser previsível.</p>
-        <a class="botao" href="#">Ver projeto</a>
-      </article>
+      <div class="carro">
+        <h2>Toyota Corolla</h2>
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2020%20Toyota%20Corolla%20LE%20standard%20front%2C%205.25.19.jpg?width=800" alt="Toyota Corolla">
+        <p>Familiar fiável e confortável, conhecido pela durabilidade e por ser uma escolha segura para toda a família.</p>
+      </div>
 
-      <article class="cartao">
-        <h2>Flexbox</h2>
-        <p>Menu horizontal e grelha de cartões com display: flex, justify-content, align-items, flex-wrap e gap.</p>
-        <a class="botao" href="#">Ver projeto</a>
-      </article>
-    </section>
+    </div>
   </main>
 
-  <footer class="rodape" id="contactos">
+  <footer>
+    <p>Stand de Carros — Viseu, Portugal · contacto@standdecarros.exemplo</p>
     <p>© 2026 Guilherme Cardoso — Tokio School, Full Stack</p>
-    <p>Tarefa 6: Flexbox</p>
   </footer>
 
 </body>
