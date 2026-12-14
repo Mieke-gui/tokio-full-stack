@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeria de Arte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Galeria de Arte</h1>
+  </header>
+
+  <main>
+    <h2>Obras em destaque</h2>
+
+    <div class="galeria">
+
+      <div class="obra">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600" alt="Pintura abstrata com cores vivas">
+        <p class="legenda-relativa">Cores em movimento — pintura abstrata.</p>
+      </div>
+
+      <div class="obra obra-destaque">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600" alt="Quadro clássico numa moldura">
+        <p class="legenda-sobreposta">Obra em destaque da semana</p>
+      </div>
+
+      <div class="obra">
+        <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=600" alt="Parede de galeria com quadros">
+        <p>Sala principal da galeria.</p>
+      </div>
+
+      <div class="obra">
+        <img src="https://images.unsplash.com/photo-1549289524-06cf8837ace5?w=600" alt="Pintura colorida em tela">
+        <p>Estudo de cores sobre tela.</p>
+      </div>
+
+    </div>
+
+    <div class="historia">
+      <p class="nota-fixa">Sobre a galeria — continua a descer a página</p>
+
+      <p>Esta galeria virtual junta obras de pintura de estilos diferentes, do clássico ao abstrato. A ideia é simples: mostrar como uma página pode organizar imagens e legendas de formas diferentes usando apenas HTML e CSS.</p>
+
+      <p>Repara no cabeçalho: ele fica sempre visível no topo, mesmo quando desces a página. Isso acontece porque o cabeçalho usa posicionamento fixo, preso à janela do navegador e não ao resto da página.</p>
+
+      <p>Na primeira obra, a legenda está deslocada um pouco para baixo e para a direita em relação ao sítio onde ficaria normalmente. É um ajuste pequeno, feito com posicionamento relativo, e o espaço original da legenda continua guardado.</p>
+
+      <p>Na segunda obra, a legenda está por cima da imagem, no canto inferior. Para isso, a caixa da obra serve de referência e a legenda posiciona-se de forma absoluta dentro dela. Sem essa referência, a legenda iria parar a outro sítio da página.</p>
+
+      <p>Este texto é propositadamente longo para a página ter altura suficiente para rolar. Assim dá para ver a diferença entre os tipos de posicionamento a funcionar, em vez de só ler a teoria.</p>
+
+      <p>O parágrafo no início desta secção acompanha a rolagem durante um trecho e depois para no limite da secção. Esse comportamento misto, primeiro normal e depois colado, é o posicionamento sticky.</p>
+
+      <p>No fim da página está o rodapé. Ele segue a ordem natural do documento, sem nenhum deslocamento, porque usa o posicionamento padrão, o static. É o comportamento normal de qualquer elemento quando não definimos outra coisa.</p>
+
+      <p>Resumindo: fixed prende ao ecrã, relative ajusta a partir do sítio normal, absolute ancora-se num elemento pai, sticky cola durante a rolagem e static é o padrão. Com estas cinco opções já dá para montar a maior parte dos layouts simples.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Galeria de Arte — Viseu, Portugal · galeria@exemplo.pt</p>
+    <p>© 2026 Guilherme Cardoso</p>
+  </footer>
+
+</body>
+</html>

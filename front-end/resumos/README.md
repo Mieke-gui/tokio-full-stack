@@ -13,3 +13,4 @@ Resumos de estudo escritos com as minhas palavras a partir das aulas do curso Fu
 | [Aula 5 — Modelo em caixa](aula-05-modelo-em-caixa/) | Conteúdo, padding, border, margin e `box-sizing` | Teste 1.5 |
 | [Aula 6 — Flexbox](aula-06-flexbox/) | Layout flexível com `display: flex` | [Tarefa 6 — Stand de Carros](../tarefa-06-flexbox/) |
 | [Aula 7 — Design responsivo](aula-07-design-responsivo/) | Media queries, viewport, unidades relativas e mobile-first | [Tarefa 7 — Restaurante Responsivo](../tarefa-07-design-responsivo/) |
+| [Aula 8 — Positioning](aula-08-positioning/) | `position` static, relative, absolute, fixed e sticky, e `z-index` | [Tarefa 8 — Galeria de Arte](../tarefa-08-positioning/) |
