@@ -14,3 +14,4 @@ Resumos de estudo escritos com as minhas palavras a partir das aulas do curso Fu
 | [Aula 6 — Flexbox](aula-06-flexbox/) | Layout flexível com `display: flex` | [Tarefa 6 — Stand de Carros](../tarefa-06-flexbox/) |
 | [Aula 7 — Design responsivo](aula-07-design-responsivo/) | Media queries, viewport, unidades relativas e mobile-first | [Tarefa 7 — Restaurante Responsivo](../tarefa-07-design-responsivo/) |
 | [Aula 8 — Positioning](aula-08-positioning/) | `position` static, relative, absolute, fixed e sticky, e `z-index` | [Tarefa 8 — Galeria de Arte](../tarefa-08-positioning/) |
+| [Aula 9 — Boas práticas](aula-09-boas-praticas/) | Semântica, acessibilidade WCAG, variáveis CSS e código limpo | [Tarefa 9 — Perfil de Utilizador](../tarefa-09-boas-praticas/) |

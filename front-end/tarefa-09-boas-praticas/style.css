@@ -1,0 +1,118 @@
+/* Variáveis: cores e espaçamentos usados em toda a página */
+:root {
+  --cor-primaria: #24507a;
+  --cor-fundo: #f4f6f8;
+  --cor-texto: #222222;
+  --espacamento: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+/* Cabeçalho do perfil */
+.perfil {
+  padding: var(--espacamento);
+  background-color: var(--cor-primaria);
+  color: white;
+  text-align: center;
+}
+
+.perfil img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.perfil h1 {
+  margin: 12px 0 6px 0;
+}
+
+.perfil p {
+  margin: 0;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: var(--espacamento);
+}
+
+/* Secção de informações pessoais */
+.info {
+  padding: var(--espacamento);
+  background-color: white;
+  border-radius: 8px;
+}
+
+.info h2 {
+  margin-top: 0;
+  color: var(--cor-primaria);
+}
+
+/* Formulário de contacto */
+.formulario {
+  margin-top: var(--espacamento);
+  padding: var(--espacamento);
+  background-color: white;
+  border-radius: 8px;
+}
+
+.formulario h2 {
+  margin-top: 0;
+  color: var(--cor-primaria);
+}
+
+.formulario label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #b9c4ce;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+
+/* Foco visível para navegar só com o teclado */
+.formulario input:focus,
+.formulario textarea:focus,
+.formulario button:focus,
+footer a:focus {
+  outline: 3px solid var(--cor-primaria);
+  outline-offset: 2px;
+}
+
+.formulario button {
+  margin-top: var(--espacamento);
+  padding: 10px 22px;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--cor-primaria);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Rodapé */
+footer {
+  padding: var(--espacamento);
+  text-align: center;
+}
+
+footer a {
+  color: var(--cor-primaria);
+}
